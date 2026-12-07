@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Boujemaa Saroui 👋
+
+### AI Enthusiast | From Agadir, Morocco 🇲🇦
+
+- 🔭 I'm learning: Python, Machine Learning, LLMs
+- 🌱 I'm interested in: AI for Cybersecurity, AI Agents
+- 🎯 My goal: Build real AI projects and share them Open Source
+
+### 🛠️ Skills
+Python | AI | Machine Learning | GitHub
 
 <!--
 **sarouiboujemaa-creator/sarouiboujemaa-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
